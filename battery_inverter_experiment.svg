@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" font-family="Helvetica, Arial, sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="820" fill="#f7f9fc"/>
+
+  <!-- Title -->
+  <text x="600" y="48" text-anchor="middle" font-size="32" font-weight="bold" fill="#1a2b4a">Battery + Inverter Runtime Experiment</text>
+  <text x="600" y="80" text-anchor="middle" font-size="18" fill="#5a6b85">Measure power on the 12&#8201;V DC side — it captures inverter losses automatically</text>
+
+  <!-- ================= TOP: WIRING DIAGRAM ================= -->
+
+  <!-- Battery -->
+  <rect x="60" y="150" width="170" height="150" rx="10" fill="#2e7d32" stroke="#1b4d20" stroke-width="3"/>
+  <text x="145" y="200" text-anchor="middle" font-size="22" font-weight="bold" fill="#fff">12&#8201;V</text>
+  <text x="145" y="230" text-anchor="middle" font-size="18" fill="#fff">BATTERY</text>
+  <text x="145" y="262" text-anchor="middle" font-size="14" fill="#d6f5d6">(e.g. 100&#8201;Ah)</text>
+  <text x="80" y="172" font-size="22" font-weight="bold" fill="#fff">+</text>
+  <text x="205" y="172" font-size="22" font-weight="bold" fill="#fff">&#8722;</text>
+
+  <!-- Fuse -->
+  <rect x="285" y="200" width="90" height="50" rx="6" fill="#ffb300" stroke="#b37e00" stroke-width="3"/>
+  <text x="330" y="231" text-anchor="middle" font-size="16" font-weight="bold" fill="#3a2c00">FUSE</text>
+
+  <!-- Measurement zone box -->
+  <rect x="410" y="120" width="230" height="210" rx="10" fill="#fff" stroke="#1565c0" stroke-width="3" stroke-dasharray="8 5"/>
+  <text x="525" y="146" text-anchor="middle" font-size="16" font-weight="bold" fill="#1565c0">MEASURE HERE (12&#8201;V DC)</text>
+
+  <!-- Clamp meter on positive lead -->
+  <circle cx="525" cy="205" r="34" fill="none" stroke="#c62828" stroke-width="6"/>
+  <path d="M525 171 a34 34 0 0 1 0 68" fill="none" stroke="#c62828" stroke-width="6" stroke-dasharray="3 6"/>
+  <text x="525" y="270" text-anchor="middle" font-size="14" font-weight="bold" fill="#c62828">Clamp meter</text>
+  <text x="525" y="288" text-anchor="middle" font-size="13" fill="#c62828">reads AMPS (DC)</text>
+  <text x="525" y="305" text-anchor="middle" font-size="12" fill="#7a1f1f">around + lead</text>
+
+  <!-- Inverter -->
+  <rect x="690" y="150" width="180" height="150" rx="10" fill="#37474f" stroke="#1c272c" stroke-width="3"/>
+  <text x="780" y="205" text-anchor="middle" font-size="20" font-weight="bold" fill="#fff">INVERTER</text>
+  <text x="780" y="232" text-anchor="middle" font-size="14" fill="#cfd8dc">12&#8201;V DC &#8594; 240&#8201;V AC</text>
+  <text x="780" y="258" text-anchor="middle" font-size="13" fill="#ffab91">80&#8211;90% efficient</text>
+
+  <!-- Laptop adapter -->
+  <rect x="925" y="180" width="110" height="90" rx="8" fill="#455a64" stroke="#1c272c" stroke-width="3"/>
+  <text x="980" y="218" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">240&#8201;V</text>
+  <text x="980" y="238" text-anchor="middle" font-size="14" fill="#fff">ADAPTER</text>
+  <text x="980" y="258" text-anchor="middle" font-size="12" fill="#cfd8dc">(e.g. 65&#8201;W)</text>
+
+  <!-- Laptop -->
+  <rect x="1075" y="175" width="70" height="55" rx="4" fill="#263238" stroke="#000" stroke-width="2"/>
+  <rect x="1068" y="230" width="84" height="10" rx="2" fill="#455a64"/>
+  <text x="1110" y="262" text-anchor="middle" font-size="14" font-weight="bold" fill="#263238">LAPTOP</text>
+
+  <!-- Wires -->
+  <!-- battery + to fuse -->
+  <line x1="230" y1="180" x2="330" y2="180" stroke="#c62828" stroke-width="5"/>
+  <line x1="330" y1="180" x2="330" y2="200" stroke="#c62828" stroke-width="5"/>
+  <!-- fuse to clamp -->
+  <line x1="375" y1="225" x2="460" y2="225" stroke="#c62828" stroke-width="5"/>
+  <line x1="460" y1="225" x2="460" y2="205" stroke="#c62828" stroke-width="5"/>
+  <line x1="460" y1="205" x2="491" y2="205" stroke="#c62828" stroke-width="5"/>
+  <!-- clamp to inverter + -->
+  <line x1="559" y1="205" x2="690" y2="205" stroke="#c62828" stroke-width="5"/>
+  <!-- battery - to inverter - (return) -->
+  <line x1="230" y1="275" x2="660" y2="275" stroke="#37474f" stroke-width="5"/>
+  <line x1="660" y1="275" x2="660" y2="250" stroke="#37474f" stroke-width="5"/>
+  <line x1="660" y1="250" x2="690" y2="250" stroke="#37474f" stroke-width="5"/>
+  <!-- inverter AC to adapter -->
+  <line x1="870" y1="225" x2="925" y2="225" stroke="#6a1b9a" stroke-width="5"/>
+  <text x="897" y="216" text-anchor="middle" font-size="12" font-weight="bold" fill="#6a1b9a">240V AC</text>
+  <!-- adapter to laptop -->
+  <line x1="1035" y1="210" x2="1075" y2="210" stroke="#455a64" stroke-width="5"/>
+
+  <!-- Voltmeter across battery -->
+  <circle cx="145" cy="370" r="26" fill="#fff" stroke="#1565c0" stroke-width="4"/>
+  <text x="145" y="377" text-anchor="middle" font-size="18" font-weight="bold" fill="#1565c0">V</text>
+  <line x1="100" y1="300" x2="100" y2="370" stroke="#1565c0" stroke-width="3" stroke-dasharray="5 4"/>
+  <line x1="100" y1="370" x2="119" y2="370" stroke="#1565c0" stroke-width="3" stroke-dasharray="5 4"/>
+  <line x1="190" y1="370" x2="210" y2="370" stroke="#1565c0" stroke-width="3" stroke-dasharray="5 4"/>
+  <line x1="210" y1="370" x2="210" y2="300" stroke="#1565c0" stroke-width="3" stroke-dasharray="5 4"/>
+  <text x="145" y="416" text-anchor="middle" font-size="13" font-weight="bold" fill="#1565c0">Voltmeter across terminals</text>
+  <text x="145" y="433" text-anchor="middle" font-size="12" fill="#1565c0">reads VOLTS (safe, no break)</text>
+
+  <!-- Danger note for AC -->
+  <rect x="690" y="320" width="345" height="40" rx="6" fill="#fff3e0" stroke="#e65100" stroke-width="2"/>
+  <text x="862" y="345" text-anchor="middle" font-size="14" font-weight="bold" fill="#e65100">DANGER: 240&#8201;V AC side is LETHAL — do not probe it</text>
+
+  <!-- ================= DIVIDER ================= -->
+  <line x1="60" y1="470" x2="1140" y2="470" stroke="#c5cedd" stroke-width="2"/>
+
+  <!-- ================= BOTTOM LEFT: THE MATH ================= -->
+  <rect x="60" y="500" width="520" height="280" rx="12" fill="#fff" stroke="#1565c0" stroke-width="2"/>
+  <text x="90" y="535" font-size="20" font-weight="bold" fill="#1a2b4a">The Math</text>
+
+  <text x="90" y="572" font-size="16" fill="#2c3e50">1. Usable energy:</text>
+  <text x="110" y="598" font-size="16" font-weight="bold" fill="#1565c0">Wh = Capacity(Ah) &#215; 12V &#215; usable%</text>
+  <text x="110" y="620" font-size="13" fill="#5a6b85">lead-acid &#8776; 50% &#160;&#160;|&#160;&#160; LiFePO&#8324; &#8776; 80&#8211;90%</text>
+
+  <text x="90" y="654" font-size="16" fill="#2c3e50">2. Power from battery:</text>
+  <text x="110" y="680" font-size="16" font-weight="bold" fill="#c62828">P = V &#215; A&#160;&#160;(measured on 12V side)</text>
+
+  <text x="90" y="714" font-size="16" fill="#2c3e50">3. Runtime:</text>
+  <text x="110" y="744" font-size="20" font-weight="bold" fill="#2e7d32">Runtime (h) = Usable Wh &#247; P</text>
+  <text x="110" y="768" font-size="13" fill="#5a6b85">Example: 600&#8201;Wh &#247; 50&#8201;W &#8776; 12 hours</text>
+
+  <!-- ================= BOTTOM RIGHT: DISCHARGE CURVE ================= -->
+  <rect x="620" y="500" width="520" height="280" rx="12" fill="#fff" stroke="#2e7d32" stroke-width="2"/>
+  <text x="650" y="535" font-size="20" font-weight="bold" fill="#1a2b4a">Discharge Test: log V vs. time</text>
+
+  <!-- axes -->
+  <line x1="690" y1="560" x2="690" y2="740" stroke="#333" stroke-width="2"/>
+  <line x1="690" y1="740" x2="1110" y2="740" stroke="#333" stroke-width="2"/>
+  <text x="660" y="565" font-size="12" fill="#333">V</text>
+  <text x="1095" y="760" font-size="12" fill="#333">time</text>
+  <text x="640" y="655" font-size="13" fill="#333" transform="rotate(-90 640 655)">Voltage</text>
+
+  <!-- gridline cutoff -->
+  <line x1="690" y1="710" x2="1110" y2="710" stroke="#c62828" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="1115" y="714" font-size="12" font-weight="bold" fill="#c62828">cutoff</text>
+
+  <!-- Lead-acid curve (gradual sag) -->
+  <path d="M695 580 C 800 600, 900 640, 990 685 S 1080 730, 1095 745" fill="none" stroke="#2e7d32" stroke-width="3"/>
+  <text x="760" y="600" font-size="13" font-weight="bold" fill="#2e7d32">lead-acid</text>
+
+  <!-- LiFePO4 curve (flat then cliff) -->
+  <path d="M695 595 L 980 612 C 1030 615, 1055 660, 1062 745" fill="none" stroke="#1565c0" stroke-width="3"/>
+  <text x="850" y="635" font-size="13" font-weight="bold" fill="#1565c0">LiFePO&#8324; (flat, then cliff)</text>
+
+  <!-- endpoint marker -->
+  <text x="700" y="770" font-size="12.5" fill="#5a6b85">Time from full charge &#8594; cutoff = your runtime answer</text>
+</svg>
