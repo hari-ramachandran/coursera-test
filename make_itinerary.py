@@ -33,8 +33,8 @@ elems = []
 
 # ---------- Header ----------
 elems.append(Paragraph("Summer 2026 Holiday", H1))
-elems.append(Paragraph("Singapore &bull; Lombok &bull; Gili Islands", SUB))
-elems.append(Paragraph("23 July &ndash; 5 August 2026  |  Group of 7", META))
+elems.append(Paragraph("Singapore &bull; Lombok", SUB))
+elems.append(Paragraph("23 July &ndash; 1 August 2026  |  Group of 7", META))
 elems.append(Spacer(1, 6))
 elems.append(HRFlowable(width="100%", thickness=1.2, color=TEAL))
 elems.append(Spacer(1, 8))
@@ -75,11 +75,7 @@ days = [
     ("29 Jul", "Lombok &mdash; Oberoi Beach Club", "Diving 2&times;/day."),
     ("30 Jul", "Lombok &mdash; Oberoi Beach Club", "Diving 2&times;/day."),
     ("31 Jul", "Lombok &mdash; Oberoi Beach Club", "Final dives. Last night at the Oberoi (7 nights total)."),
-    ("1 Aug", "Gili Meno", "Transfer to Gili Meno. Island stay &mdash; snorkelling, beach, slow pace."),
-    ("2 Aug", "Gili Meno", "Gili Meno."),
-    ("3 Aug", "Gili Meno", "Gili Meno."),
-    ("4 Aug", "Gili Meno", "Gili Meno &mdash; final island day."),
-    ("5 Aug", "Singapore", "Return transfer to Singapore. Trip ends / onward departures."),
+    ("1 Aug", "Singapore", "Depart Lombok and fly back to Singapore. Trip ends / onward departures."),
 ]
 rows = [[Paragraph("<b>Date</b>", DAYBODY), Paragraph("<b>Location</b>", DAYBODY), Paragraph("<b>Plan</b>", DAYBODY)]]
 for d, loc, desc in days:
