@@ -141,8 +141,7 @@ at.setStyle(TableStyle([
 ]))
 elems.append(at)
 elems.append(Spacer(1, 4))
-elems.append(Paragraph("Who pays: Hari &rarr; $3,800 (SGD) &bull; Anna Lisa &rarr; &euro;2,573 &bull; Andrea &rarr; &euro;2,573. "
-                       "Plus &lsquo;Aura&rsquo; (10 days): Rp32,333,333 &asymp; &euro;1,586.", SMALL))
+elems.append(Paragraph("Who pays: Hari &rarr; $3,800 (SGD) &bull; Anna Lisa &rarr; &euro;2,573 &bull; Andrea &rarr; &euro;2,573.", SMALL))
 
 # ---------- Diving ----------
 elems.append(Paragraph("Diving (Oberoi, Lombok)", H2))
