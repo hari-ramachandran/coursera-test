@@ -95,6 +95,20 @@ dt.setStyle(TableStyle([
 ]))
 elems.append(dt)
 
+# ---------- About the Oberoi ----------
+elems.append(Paragraph("About The Oberoi Beach Resort, Lombok", H2))
+elems.append(Paragraph(
+    "Set on the beachfront at <b>Medana Bay, North Lombok</b>, the resort spreads across roughly "
+    "<b>24 acres</b> of landscaped tropical gardens looking directly out to the <b>Gili Islands</b>. "
+    "Accommodation is <b>50 thatched-roof villas and pavilions</b> (20 walled-garden villas, many with "
+    "private pools, plus 30 terrace pavilions) with polished teak floors and four-poster beds.", BODY))
+elems.append(Spacer(1, 4))
+elems.append(Paragraph(
+    "Facilities include a <b>40-metre beachfront pool</b>, the open-air <b>Oberoi Spa</b>, and three "
+    "dining venues &mdash; <b>Lumbung Restaurant</b>, <b>Sunbird Caf&eacute;</b> and <b>Tokek Bar</b>. "
+    "The <b>Beach Club</b> offers complimentary snorkelling, sea kayaking and paddle-boarding, and there "
+    "is an on-site <b>PADI-certified dive centre</b> with direct access to the Gili dive sites.", BODY))
+
 # ---------- Accommodation ----------
 elems.append(Paragraph("Accommodation", H2))
 elems.append(Paragraph(
@@ -158,6 +172,48 @@ dvt.setStyle(TableStyle([
     ("RIGHTPADDING", (0,0), (-1,-1), 7),
 ]))
 elems.append(dvt)
+
+# ---------- Gili dive sites ----------
+elems.append(Paragraph("Diving Around the Gili Islands", H2))
+elems.append(Paragraph(
+    "The Gili Islands (Trawangan, Meno, Air) sit a short boat ride from Medana Bay and offer easy, "
+    "current-friendly diving for all levels. Best season is <b>April&ndash;October</b>; water is a warm "
+    "<b>26&ndash;30&deg;C</b>. Sites can be run from the Oberoi&rsquo;s own dive centre or with Gili-based "
+    "operators.", BODY))
+elems.append(Spacer(1, 6))
+sites = [
+    ["Dive Site", "Where", "Depth", "Highlights"],
+    ["Shark Point (Shark Reef)", "NW Gili Trawangan", "5&ndash;50 m+", "White-tip & black-tip sharks, schooling jackfish, turtles, deep drop-off"],
+    ["Manta Point", "S Gili Trawangan", "~5&ndash;18 m", "Manta & eagle rays (wet season), staghorn coral, turtles; beginner-friendly"],
+    ["Turtle Heaven", "NE Gili Meno", "10&ndash;30 m", "Pinnacle with hard & soft coral; Hawksbill and Green turtles"],
+    ["Meno Wall / Simon&rsquo;s Reef", "N Gili Meno", "3&ndash;18 m", "Sloping reef, macro life (shrimp, crabs), great visibility"],
+    ["Hans Reef", "NE Gili Air", "3&ndash;22 m", "Macro paradise &mdash; frogfish, seahorses, ghost pipefish, nudibranchs"],
+    ["Halik Reef", "E Gili Trawangan", "5&ndash;28 m", "Drift dive, turtles, reef sharks, schooling fish"],
+]
+srows = [[Paragraph(f"<b>{c}</b>", DAYBODY) for c in sites[0]]]
+for r in sites[1:]:
+    srows.append([Paragraph(r[0], DAYBODY), Paragraph(r[1], DAYBODY),
+                  Paragraph(r[2], DAYBODY), Paragraph(r[3], DAYBODY)])
+st = Table(srows, colWidths=[40*mm, 30*mm, 20*mm, 75*mm], repeatRows=1)
+st.setStyle(TableStyle([
+    ("BACKGROUND", (0,0), (-1,0), TEAL),
+    ("TEXTCOLOR", (0,0), (-1,0), colors.white),
+    ("ROWBACKGROUNDS", (0,1), (-1,-1), [colors.white, SAND]),
+    ("GRID", (0,0), (-1,-1), 0.4, colors.HexColor("#d8d2c4")),
+    ("VALIGN", (0,0), (-1,-1), "TOP"),
+    ("TOPPADDING", (0,0), (-1,-1), 5),
+    ("BOTTOMPADDING", (0,0), (-1,-1), 5),
+    ("LEFTPADDING", (0,0), (-1,-1), 7),
+    ("RIGHTPADDING", (0,0), (-1,-1), 7),
+]))
+elems.append(st)
+elems.append(Spacer(1, 5))
+elems.append(Paragraph(
+    "<b>Dive centres:</b> easiest is the <b>Oberoi&rsquo;s on-site PADI dive centre</b> (boat dives "
+    "straight to the Gilis). Established Gili operators for day trips / courses include "
+    "<b>Manta Dive</b> and <b>Trawangan Dive</b> (Gili Trawangan), <b>Oceans 5</b> (Gili Air) and "
+    "<b>Divine Divers</b> (Gili Meno). Andrea&rsquo;s Advanced Open Water and Clemente&rsquo;s Junior "
+    "Open Water can be completed across these sites during the Lombok stay.", SMALL))
 
 elems.append(Spacer(1, 14))
 elems.append(HRFlowable(width="100%", thickness=0.8, color=colors.HexColor("#cccccc")))
